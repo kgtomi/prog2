@@ -93,4 +93,4 @@ UML class diagram: [docs/uml.md](docs/uml.md).
 
 ## Contributors
 
-- Tamás Kisgadó
+- Tamás Kisgadó (HQDRG3)
